@@ -34,4 +34,4 @@ jobs:
           context: .
           file: Dockerfile
           push: true
-          tags: vohoangbao/it4409-sample:staging
+          tags: merlokmac/it4409-sample:staging
